@@ -1,0 +1,1 @@
+This is a step-by-step guide to set up your own "Envelope Fundraiser".
