@@ -1,8 +1,6 @@
 This is a step-by-step guide to set up your own "Envelope Fundraiser".
 ===
 
-***
-
 ## Setting up the app
 #### 1. Download the repo and open the directory in a terminal window
 
